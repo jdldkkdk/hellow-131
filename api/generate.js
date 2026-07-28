@@ -24,7 +24,7 @@ export default async function handler(req, res) {
 3. 관리자에게 전달할 수신 메시지(최종 보고서)`;
 
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`,
       {
         method: 'POST',
         headers: {
